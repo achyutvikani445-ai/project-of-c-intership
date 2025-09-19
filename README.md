@@ -1,1 +1,1 @@
-# project-of-c-intership
+# project of c++ intership
